@@ -1,0 +1,51 @@
+{
+  "name": "n8n-nodes-clearstream",
+  "version": "1.0.5",
+  "description": "Official n8n Community Node for the 20 Clearstream pure-HTTP (256 MB, cookie-free, Standby-ready, $0.09-$4.90/1k) Apify Data APIs.",
+  "keywords": [
+    "n8n-community-node-package",
+    "apify",
+    "clearstream",
+    "web-scraping",
+    "youtube",
+    "linkedin",
+    "reddit",
+    "shopify",
+    "sec-edgar",
+    "email-verifier"
+  ],
+  "license": "MIT",
+  "homepage": "https://apify.com/clearstream",
+  "author": {
+    "name": "Clearstream",
+    "email": "russell.holck@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clearstream-api/n8n-nodes-clearstream.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && cp nodes/ClearstreamData/clearstream.svg dist/nodes/ClearstreamData/clearstream.svg",
+    "test": "node -e \"const c = require('./dist/credentials/ClearstreamApifyApi.credentials.js'); const n = require('./dist/nodes/ClearstreamData/ClearstreamData.node.js'); new c.ClearstreamApifyApi(); const node = new n.ClearstreamData(); if (node.description.properties[0].options.length !== 20) process.exit(1); console.log('PASS: 20 Clearstream actors + credential verified');\""
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/ClearstreamApifyApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ClearstreamData/ClearstreamData.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "^5.6.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
