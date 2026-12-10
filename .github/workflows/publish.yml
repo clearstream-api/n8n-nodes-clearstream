@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
-      - run: npm install
+      - run: npm install --ignore-scripts
       - run: npm run build
       - run: npm test
       - name: Publish with cryptographic SLSA v1 provenance
