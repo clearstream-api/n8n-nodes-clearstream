@@ -3,12 +3,18 @@ import type {
 	ICredentialTestRequest,
 	ICredentialType,
 	INodeProperties,
+	Icon,
 } from 'n8n-workflow';
 
 export class ClearstreamApifyApi implements ICredentialType {
 	name = 'clearstreamApifyApi';
 
 	displayName = 'Clearstream Apify API';
+
+	icon: Icon = {
+		light: 'file:clearstream.svg',
+		dark: 'file:clearstream.dark.svg',
+	};
 
 	documentationUrl = 'https://apify.com/clearstream';
 
@@ -21,7 +27,7 @@ export class ClearstreamApifyApi implements ICredentialType {
 			default: '',
 			required: true,
 			description:
-				'Get a free Apify API token ($5/mo credit, no card) from console.apify.com/settings/integrations',
+				'Get a free Apify API token ($5/mo credit, no credit card) from console.apify.com/settings/integrations',
 		},
 	];
 
