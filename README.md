@@ -1,8 +1,8 @@
 # `n8n-nodes-clearstream`
 
-Official **n8n Community Node** exposing all **20 `@clearstream` pure-HTTP (`256 MB` RAM, zero-login, Standby-ready) Apify Data APIs** (`$0.09–$4.90 / 1k`, `$0` on failed/empty items) natively inside n8n workflows.
+Official **n8n Community Node** (`usableAsTool: true` for n8n AI Agents) exposing all **20 `@clearstream` pure-HTTP (`256 MB` RAM, zero-login, Standby-ready) Apify Data APIs** (`$0.09–$4.90 / 1k`, `$0` on failed/empty items) natively inside n8n workflows.
 
-> **Status:** 10 Actors are **Live Now** on the public Apify Store (`youtube-transcript-chapters-mcp`, `linkedin-jobs-realtime-api`, `google-ads-transparency-api`, `linkedin-company-scraper-api`, `youtube-channel-search-api`); the remaining 15 are **Rolling Out Dec 9–11**.
+> **Status:** **15 Actors are Live Now** on the public Apify Store (`https://apify.com/clearstream`); the final 5 are **Rolling Out Dec 11**. Every free Apify account includes **$5/mo free usage** (no credit card required).
 
 ## Installation (npm — Official n8n Community Node)
 
@@ -11,9 +11,9 @@ Install directly inside n8n via **Settings → Community Nodes → Install → `
 ### Local GitHub Development:
 
 ```bash
-git clone https://github.com/clearstream-api/clearstream-apify-mcp-templates.git
-cd clearstream-apify-mcp-templates/packages/n8n-nodes-clearstream
-npm run build
+git clone https://github.com/clearstream-api/n8n-nodes-clearstream.git
+cd n8n-nodes-clearstream
+npm install && npm run build
 npm link
 
 mkdir -p ~/.n8n/custom
@@ -22,9 +22,9 @@ npm init -y 2>/dev/null || true
 npm link n8n-nodes-clearstream
 ```
 
-Then restart n8n and search for **Clearstream Data APIs (Apify)** in the node picker.
+Then restart n8n and search for **Clearstream Data APIs** in the node picker (or attach **Clearstream Data APIs Tool** directly to any n8n **AI Agent** node).
 
-> **Zero-Install Alternative:** You can import any of the 8 ready-to-use workflows in [`../../n8n/`](../../n8n/) directly into n8n Cloud or self-hosted n8n using standard built-in **HTTP Request** nodes (no custom node installation required).
+> **Zero-Install Alternative:** Import any of the 8 ready-to-use workflows in [`clearstream-apify-mcp-templates/n8n`](https://github.com/clearstream-api/clearstream-apify-mcp-templates/tree/main/n8n) directly into n8n Cloud or self-hosted n8n using standard built-in **HTTP Request** nodes.
 
 ## Credentials
 
@@ -32,7 +32,27 @@ Create a **Clearstream Apify API** credential using your Apify API token (`$5/mo
 
 ## Included 20 Actors (`$0.09–$4.90 / 1k`)
 
-- **Live Now (5):** YouTube Transcripts & RAG (`$2.49/1k`), LinkedIn Jobs (`$1.20/1k`, `+$0.50` detail), Google Ads Transparency (`$2.25/1k`), LinkedIn Company Profiles (`$2.90/1k`), YouTube Channel & Search (`$0.99/1k`)
-- **Rolling Out Dec 9–11 (15):** YouTube Comments (`$1.49/1k`), Google Trends (`$4.50/1k`), Website Contacts/Tech/Markdown (`$2.50/1k`), Google News (`$2.50/1k`, `+$1.00` decode), LinkedIn Ad Library (`$2.20/1k`, `+$0.80` detail), Reddit Posts & Comments (`$1.39/1k`), YouTube Shorts (`$2.90/1k`), Amazon Products & Reviews (`$3.90/1k`, `$1.90/1k` reviews), Email Verifier MX/SPF/DMARC/SMTP (`$0.69/1k`, `enableSmtpCheck: false` default), 6-in-1 ATS Tech Jobs Boards — Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive (`$3.50/1k`), App Store & Google Play Reviews (`$0.09/1k`), Technical SEO & AI Audit (`$4.90/1k`), Sitemap & LLM Markdown Crawler (`$2.90/1k`), SEC EDGAR Filings & XBRL (`$2.25/1k`), Shopify Store Products & Apps Intel (`$0.79/1k`)
+- **Live Now (15):**
+  - YouTube Transcripts, Chapters & RAG (`$2.49/1k`)
+  - LinkedIn Jobs Real-Time (`$1.20/1k`, `+$0.50` detail)
+  - Google Ads Transparency (`$2.25/1k`)
+  - LinkedIn Company Profiles + Website Emails (`$2.90/1k`)
+  - YouTube Channel & Viral Outlier Search (`$0.99/1k`)
+  - Sitemap, `llms.txt` & LLM Markdown Crawler (`$2.90/1k`)
+  - Shopify Store Products, Apps & Lead Intel (`$0.79/1k`)
+  - SEC EDGAR Filings, Form 4 XML & XBRL (`$2.25/1k`)
+  - 6-in-1 ATS Tech Jobs Boards — Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive (`$3.50/1k`)
+  - Technical SEO, Schema & 2026 AI-Search (GEO) Audit (`$4.90/1k`)
+  - YouTube Comments, Nested Replies & AI Sentiment (`$1.49/1k`)
+  - Google Trends Breakout & Real-Time (`$4.50/1k`)
+  - Website Contacts, 90+ Tech Stack & LLM Markdown (`$2.50/1k`)
+  - Google News Crisis & Canonical URL Decoder (`$2.50/1k`, `+$1.00` decode)
+  - LinkedIn Ad Library, EU Impressions & Spend (`$2.20/1k`, `+$0.80` detail)
+- **Rolling Out Dec 11 (5):** Reddit Posts & Comments (`$1.39/1k`), YouTube Shorts Viral (`$2.90/1k`), Amazon Products & Reviews (`$3.90/1k`, `$1.90/1k` reviews), Email Verifier MX/SPF/DMARC/SMTP (`$0.69/1k`, `enableSmtpCheck: false` default), App Store & Google Play Reviews (`$0.09/1k`).
+
+## Also Available for Claude, Cursor & AI Agents
+
+- **MCP Server (npm):** `npx -y clearstream-mcp` ([npm](https://www.npmjs.com/package/clearstream-mcp) · [GitHub](https://github.com/clearstream-api/clearstream-mcp))
+- **Agent Skills (`SKILL.md`):** `npx skills add clearstream-api/clearstream-agent-skills` ([GitHub](https://github.com/clearstream-api/clearstream-agent-skills))
 
 Storefront & docs: https://apify.com/clearstream
