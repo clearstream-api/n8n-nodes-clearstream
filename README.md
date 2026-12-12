@@ -2,7 +2,7 @@
 
 Official **n8n Community Node** (`usableAsTool: true` for n8n AI Agents) exposing all **20 `@clearstream` pure-HTTP (`256 MB` RAM, zero-login, Standby-ready) Apify Data APIs** (`$0.09–$4.90 / 1k`, `$0` on failed/empty items) natively inside n8n workflows.
 
-> **Status:** **15 Actors are Live Now** on the public Apify Store (`https://apify.com/clearstream`); the final 5 are **Rolling Out Dec 11**. Every free Apify account includes **$5/mo free usage** (no credit card required).
+> **Status:** **All 20 Actors are Live Now** on the public Apify Store (`https://apify.com/clearstream`). Every free Apify account includes **$5/mo free usage** (no credit card required).
 
 ## Installation (npm — Official n8n Community Node)
 
@@ -32,7 +32,7 @@ Create a **Clearstream Apify API** credential using your Apify API token (`$5/mo
 
 ## Included 20 Actors (`$0.09–$4.90 / 1k`)
 
-- **Live Now (15):**
+- **All 20 Live Now on Apify Store:**
   - YouTube Transcripts, Chapters & RAG (`$2.49/1k`)
   - LinkedIn Jobs Real-Time (`$1.20/1k`, `+$0.50` detail)
   - Google Ads Transparency (`$2.25/1k`)
@@ -48,7 +48,11 @@ Create a **Clearstream Apify API** credential using your Apify API token (`$5/mo
   - Website Contacts, 90+ Tech Stack & LLM Markdown (`$2.50/1k`)
   - Google News Crisis & Canonical URL Decoder (`$2.50/1k`, `+$1.00` decode)
   - LinkedIn Ad Library, EU Impressions & Spend (`$2.20/1k`, `+$0.80` detail)
-- **Rolling Out Dec 11 (5):** Reddit Posts & Comments (`$1.39/1k`), YouTube Shorts Viral (`$2.90/1k`), Amazon Products & Reviews (`$3.90/1k`, `$1.90/1k` reviews), Email Verifier MX/SPF/DMARC/SMTP (`$0.69/1k`, `enableSmtpCheck: false` default), App Store & Google Play Reviews (`$0.09/1k`).
+  - Reddit Posts, Comments & Buyer Intent (`$1.39/1k`, `$0.69/1k` comments)
+  - YouTube Shorts Viral Outlier (`$2.90/1k`)
+  - Amazon Products & Verified Reviews (`$3.90/1k`, `$1.90/1k` reviews)
+  - Email Verifier MX/SPF/DMARC/SMTP (`$0.69/1k`, `enableSmtpCheck: false` default)
+  - Apple App Store & Google Play Reviews (`$0.09/1k`)
 
 ## Also Available for Claude, Cursor & AI Agents
 

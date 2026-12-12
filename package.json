@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-clearstream",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Official n8n Community Node for the 20 Clearstream pure-HTTP (256 MB, cookie-free, Standby-ready, $0.09-$4.90/1k) Apify Data APIs.",
   "keywords": [
     "n8n-community-node-package",
